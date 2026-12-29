@@ -27,6 +27,8 @@ Get the file from the [newest version](https://github.com/imrishabhchauhan/vibeg
 - **Mac:** open the `.dmg` and move the app into Applications. Open it once, then go to System Settings, Privacy & Security, and click "Open Anyway". The button is there for about an hour.
 - **Windows:** open the `.exe`. When Windows shows a blue window, click "More info", then "Run anyway".
 
+Some new Windows 11 computers have "Smart App Control" switched on. It blocks apps that Microsoft does not know yet, and it has no "Run anyway". On such a computer the app cannot be installed at the moment.
+
 ## What you need
 
 - Claude Code or Codex with your own login. The app helps you to get it.
